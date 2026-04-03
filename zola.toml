@@ -1,0 +1,62 @@
+base_url = "https://jeffrey-ke.github.io"
+title = "Jeffrey Ke"
+description = "Technical essays and meditations."
+author = "Jeffrey Ke"
+compile_sass = false
+build_search_index = true
+generate_feeds = true
+theme = "tabi"
+
+taxonomies = [{name = "tags", feed = true}]
+
+[search]
+include_title = true
+include_description = true
+include_path = true
+include_content = true
+index_format = "elasticlunr_json"
+
+[markdown]
+bottom_footnotes = true
+smart_punctuation = true
+external_links_class = "external"
+
+[markdown.highlighting]
+theme = "catppuccin-mocha"
+
+[extra]
+theme_switcher = true
+default_theme = ""
+katex = true
+toc = true
+copy_button = true
+show_reading_time = true
+show_date = true
+show_previous_next_article_links = true
+quick_navigation_buttons = true
+feed_icon = true
+separator = "•"
+tag_sorting = "frequency"
+
+menu = [
+    { name = "blog", url = "blog", trailing_slash = true },
+    { name = "archive", url = "archive", trailing_slash = true },
+    { name = "tags", url = "tags", trailing_slash = true },
+]
+
+socials = [
+    { name = "github", url = "https://github.com/jeffrey-ke/", icon = "github" },
+]
+
+footer_menu = [
+    { url = "sitemap.xml", name = "sitemap", trailing_slash = false },
+]
+
+# Content Security Policy — allows KaTeX and local assets
+allowed_domains = [
+    { directive = "font-src", domains = ["'self'", "data:"] },
+    { directive = "img-src", domains = ["'self'", "https://*", "data:"] },
+    { directive = "script-src", domains = ["'self'"] },
+    { directive = "style-src", domains = ["'self'", "'unsafe-inline'"] },
+]
+enable_csp = true
